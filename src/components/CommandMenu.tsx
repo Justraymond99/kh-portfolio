@@ -5,7 +5,8 @@ import { useEffect, useState } from "react";
 const links = [
   { id: "hero", label: "Awaken", glyph: "✦" },
   { id: "about", label: "Story", glyph: "❖" },
-  { id: "projects", label: "Worlds", glyph: "✧" },
+  { id: "experience", label: "Journey", glyph: "✧" },
+  { id: "projects", label: "Worlds", glyph: "✦" },
   { id: "contact", label: "Connect", glyph: "♦" },
 ];
 

@@ -13,7 +13,7 @@ export default function Projects() {
     <section id="projects" className="relative px-6 py-28 md:pl-64">
       <div className="mx-auto max-w-6xl">
         <Reveal>
-          <SectionHeading eyebrow="Page 02" title="Worlds Visited" />
+          <SectionHeading eyebrow="Page 03" title="Worlds Visited" />
         </Reveal>
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

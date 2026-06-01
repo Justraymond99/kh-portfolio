@@ -47,10 +47,12 @@ export default function Hero() {
             <span className="relative z-10">Enter the Worlds</span>
           </a>
           <a
-            href="#contact"
+            href={profile.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-xl border border-kh-cyan/40 bg-night-800/40 px-7 py-3 font-display text-sm uppercase tracking-[0.2em] text-kh-cyan transition hover:border-kh-cyan/80 hover:shadow-[0_0_30px_-8px_var(--color-kh-cyan)]"
           >
-            Connect
+            Résumé
           </a>
         </div>
       </div>

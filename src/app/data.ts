@@ -9,10 +9,11 @@ export type Project = {
 
 export const profile = {
   name: "Raymond Sekyere",
-  title: "Keyblade Wielder · Software Developer",
+  title: "Keyblade Wielder · Software Engineer",
   tagline:
     "I open doors to new worlds — building thoughtful, resilient software one heart at a time.",
-  location: "Destiny Islands → Anywhere",
+  location: "Bronx, New York",
+  resumeUrl: "/Raymond_Sekyere_Resume.pdf",
   available: true,
 };
 
@@ -23,18 +24,54 @@ export const about = {
     "Just a developer from the Bronx, ready to take on the world.",
   ],
   stats: [
-    { label: "Worlds Visited", value: "12+", note: "projects shipped" },
-    { label: "Years Wielding", value: "5", note: "of experience" },
-    { label: "Allies Made", value: "∞", note: "great teammates" },
+    { label: "Daily Users", value: "2.6K", note: "served at scale" },
+    { label: "P95 Latency", value: "-40%", note: "faster systems" },
+    { label: "Uptime", value: "99.9%", note: "in production" },
   ],
   abilities: [
+    "Python",
+    "Go",
     "TypeScript",
     "React / Next.js",
-    "Node.js",
-    "Python",
-    "UI / UX Design",
-    "Cloud & DevOps",
+    "React Native",
+    "gRPC",
+    "PyTorch",
+    "Redis",
+    "PostgreSQL",
+    "Docker",
+    "AWS",
+    "CI/CD",
   ],
+};
+
+export type Experience = {
+  role: string;
+  company: string;
+  location: string;
+  period: string;
+  bullets: string[];
+};
+
+export const experience: Experience[] = [
+  {
+    role: "Software Engineer",
+    company: "Adden Technology Limited",
+    location: "Remote",
+    period: "Aug 2020 — Present",
+    bullets: [
+      "Owned architecture and delivery of core web and AI platforms serving 5,000+ monthly users under high-concurrency load, driving 2,000 → 2,600 DAU growth across APIs, data models, and frontend systems.",
+      "Re-architected backend services and data access layers, achieving 35–40% P95 latency reduction and enabling horizontal scaling while stabilizing production traffic.",
+      "Led design and rollout of an AI legal assistant handling 5,000+ monthly queries with sub-second responses, improving customer satisfaction and retention.",
+      "Designed CI/CD and release automation, cutting deployment cycles from days to hours and accelerating iteration by 40%.",
+      "Owned production reliability and engineering standards, reducing error rates by 18% through observability, incident response, architecture reviews, and mentorship.",
+    ],
+  },
+];
+
+export const education = {
+  school: "CUNY Borough of Manhattan Community College",
+  degree: "A.A.S. in Computer Science",
+  location: "Manhattan, New York",
 };
 
 export const projects: Project[] = [
@@ -48,11 +85,11 @@ export const projects: Project[] = [
     href: "https://github.com/Justraymond99/buddy_walk",
   },
   {
-    title: "Final Form",
-    role: "Creator · Live App",
+    title: "Final Form AI",
+    role: "Creator · Live SaaS",
     blurb:
-      "An AI fitness & nutrition app: a workout engine that rebuilds plans daily around your level and recovery, macro-matched nutrition, a voice food logger, and 24/7 AI coaching — all on one dashboard.",
-    tags: ["Next.js", "AI", "TypeScript", "Vercel"],
+      "A production AI fitness SaaS that automates personalized coaching. Achieved 40% lower inference cost, ~200ms perceived latency reduction, and 99%+ uptime via 6 specialized AI services with edge caching, per-user quotas, and real-time Supabase + React Query sync across 25+ tables.",
+    tags: ["Next.js", "React Native", "TypeScript", "PostgreSQL", "Supabase"],
     rarity: "Summon",
     href: "https://final-form-ai.vercel.app/",
   },
@@ -64,6 +101,15 @@ export const projects: Project[] = [
     tags: ["PyTorch", "Ray", "Redis", "FastAPI", "Kubernetes"],
     rarity: "Keyblade",
     href: "https://github.com/Justraymond99/inferno",
+  },
+  {
+    title: "Aero Arc Relay",
+    role: "Team of 3 · Distributed Systems",
+    blurb:
+      "A Redis-backed relay coordination system reaching 99.9% routing availability, resolving ownership in a single O(1) Redis GET. Built alongside two other devs: TTL/half-life session ownership, graceful degradation during Redis outages, deterministic lifecycle tests, and Prometheus instrumentation cut production incidents by ~50%.",
+    tags: ["Go", "gRPC", "Redis", "Prometheus"],
+    rarity: "Drive",
+    href: "https://github.com/Aero-Arc",
   },
   {
     title: "HeadCrackBot",
